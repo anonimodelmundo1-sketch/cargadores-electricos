@@ -1,0 +1,36 @@
+name: Actualizar cargadores y publicar
+on:
+  schedule:
+    - cron: "41 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+concurrency: publicar
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Descargar los cargadores
+        run: |
+          Q='data=[out:json][timeout:160];area["ISO3166-1"="ES"][admin_level=2]->.a;nwr["amenity"="charging_station"](area.a);out center tags;'
+          for i in 1 2 3 4 5 6; do
+            for S in https://overpass-api.de/api/interpreter https://overpass.private.coffee/api/interpreter; do
+              curl -fsS --max-time 200 -A "cargadores-electricos (github.com/anonimodelmundo1-sketch)" -o /tmp/o.json --data-urlencode "$Q" $S && node generar.mjs /tmp/o.json /tmp/cargadores.json && break 2
+            done; sleep 60
+          done
+          test -s /tmp/cargadores.json
+      - name: Publicar
+        run: |
+          N="github-actions[bot]"; M="41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "$N"; git config user.email "$M"
+          if [ "$(date +%d)" = "01" ]; then date -u > actividad.txt; git add actividad.txt; git commit -qm "Sigue activo" && git push || true; fi
+          mkdir -p /tmp/web && cp index.html /tmp/cargadores.json /tmp/web/ && cd /tmp/web && touch .nojekyll
+          git init -q -b web && git config user.name "$N" && git config user.email "$M"
+          git add -A && git commit -qm "Cargadores actualizados"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" web
