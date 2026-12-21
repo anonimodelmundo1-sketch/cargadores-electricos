@@ -1,0 +1,64 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cargadores de coche eléctrico cerca de ti</title><meta name="description" content="Encuentra cargadores de coche eléctrico en España por enchufe y potencia. Gratis y sin registro.">
+<meta property="og:title" content="Cargadores de coche eléctrico cerca de ti"><meta property="og:description" content="Busca por localidad, enchufe y potencia en toda España.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23312e81'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23fde047'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;800&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>:root{color-scheme:light dark;--f:"Albert Sans";--bg:light-dark(#fff,#11111f);--ink:light-dark(#17163a,#efeffc);--dim:light-dark(#55557a,#b9b9d6);--line:light-dark(#d9d9ea,#34345a);--top:#312e81;--main:#4338ca;--a:light-dark(#4338ca,#b4b1ff)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 var(--f),system-ui,sans-serif;display:grid;grid-template:auto minmax(0,1fr)/430px minmax(0,1fr)}
+header{grid-column:1/-1;background:var(--top);color:#fff;padding:12px 18px;display:flex;flex-wrap:wrap;gap:4px 20px;align-items:baseline}
+h1{font-size:26px;font-weight:800;line-height:1.15;margin:0}#age{margin:0;font-size:16px}
+aside{overflow-y:auto;padding:16px 18px 28px}#map{z-index:0;background:var(--line);min-height:0}
+h2{font-size:22px;font-weight:800;line-height:1.2;margin:0 0 6px}h3{font-size:17px;margin:22px 0 8px}p{margin:0 0 10px}.s{font-size:15px;color:var(--dim)}
+button,input,select{font:600 16px var(--f),system-ui,sans-serif;min-height:44px;border-radius:8px;border:1.5px solid var(--line);background:transparent;color:inherit;padding:8px 14px}
+input{width:100%;font-weight:400}select{background:var(--bg);width:100%}button{cursor:pointer}.go{background:var(--main);border-color:var(--main);color:#fff}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--a);outline-offset:2px}
+.row{display:flex;gap:8px;margin-bottom:12px}.row input{flex:1}.row button{flex:none}
+ul{list-style:none;margin:0;padding:0}.list>li{border-top:1px solid var(--line)}.list>li>button{width:100%;text-align:left;border:0;border-radius:0;padding:11px 2px;font-weight:400;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.list b{font-weight:700}a{color:var(--a)}details{border-top:1px solid var(--line);padding:4px 0}summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;padding:8px 6px 8px 0;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}th{font-weight:600;font-size:15px;color:var(--dim)}
+.leaflet-container{font:15px/1.4 var(--f),system-ui,sans-serif}.leaflet-popup-content{color:#1b1b1b}
+@media(max-width:800px){body{grid-template:auto 40% minmax(0,1fr)/minmax(0,1fr)}#map{grid-row:2}h1{font-size:22px}header{padding:10px 14px}aside{padding:14px 14px 28px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.f{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px}.f label{font-size:15px;color:var(--dim)}.f label.c{grid-column:1/-1;display:flex;gap:10px;align-items:center;min-height:44px;color:inherit;font-size:16px}.c input{width:22px;height:22px;min-height:0;accent-color:var(--main)}
+.kw{flex:none;text-align:right;font-weight:800;font-size:19px;line-height:1.15}.kw small{display:block;font-weight:400;font-size:15px;color:var(--dim)}
+.lg{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:15px}.lg i{display:inline-block;width:13px;height:13px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.ir{display:inline-flex;align-items:center;min-height:44px;padding:8px 16px;border-radius:8px;background:var(--main);color:#fff;text-decoration:none;font-weight:600}</style></head>
+<body><header><h1>Cargadores de coche eléctrico</h1><p id="age">Cargando el mapa</p></header>
+<aside><div class="row"><input id="q" type="search" placeholder="Escribe una localidad" aria-label="Escribe una localidad" autocomplete="off"><button id="gps" class="go">Cerca de mí</button></div><div id="r" aria-live="polite"></div>
+<div class="f"><label>Enchufe<select id="en"><option value="-1">Todos</option><option value="0">CCS (rápida)</option><option value="1">CHAdeMO</option><option value="2">Tipo 2</option><option value="3">Tesla</option><option value="4">Doméstico</option></select></label><label>Potencia<select id="po"><option value="0">Cualquiera</option><option value="11">11 kW o más</option><option value="22">22 kW o más</option><option value="50">50 kW o más</option><option value="100">100 kW o más</option><option value="150">150 kW o más</option></select></label><label class="c"><input type="checkbox" id="gr">Solo los que constan como gratuitos</label></div>
+<div id="p" aria-live="polite"></div>
+<h3>Colores del mapa</h3><div class="lg"><span><i style="background:#b91c1c"></i>50 kW o más</span><span><i style="background:#4338ca"></i>Menos de 50 kW</span><span><i style="background:#6b7280"></i>Potencia sin dato</span></div>
+<details><summary>Antes de ir</summary><p>Esta página no sabe si un cargador está libre, ocupado o averiado. Compruébalo en <a href="https://www.mapareve.es/mapa-puntos-recarga" target="_blank" rel="noopener">MapaREVE</a>, el mapa oficial, o en la aplicación de la empresa.</p><p>El mapa lo hacen voluntarios, así que pueden faltar cargadores o datos.</p></details>
+<p class="s">Datos: <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, licencia ODbL. Localidades: <a href="https://open-meteo.com/">Open-Meteo</a>. Esta página no es oficial. No guarda tu ubicación.</p></aside><div id="map" aria-label="Mapa de cargadores"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script>
+const $=i=>document.getElementById(i),e=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),nrm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+const get=(u,ms=25000,t="json")=>{const c=new AbortController(),k=setTimeout(()=>c.abort(),ms);return fetch(u,{signal:c.signal}).then(r=>{if(!r.ok)throw r.status;return r[t]()}).finally(()=>clearTimeout(k))};
+const dist=(a,b,c,d)=>Math.hypot((a-c)*111.32,(b-d)*111.32*Math.cos((a+c)/2*Math.PI/180)),km=v=>v<1?Math.round(v*100)*10+" m":v.toFixed(v<10?1:0).replace(".",",")+" km";
+const num=(v,d=0)=>v==null||isNaN(v)?"sin dato":(+v).toFixed(d).replace(".",",");
+const sav=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
+const setHash=h=>{try{history.replaceState(null,"",h?"#"+h:location.pathname+location.search)}catch{}};
+const mapa=(c,z)=>{const m=L.map("map",{zoomControl:true}).setView(c,z);L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(m);return m};
+const gps=(b,cb)=>{const t=b.textContent,end=x=>{b.textContent=x;setTimeout(()=>b.textContent=t,4000)};if(!navigator.geolocation)return end("No disponible");b.textContent="Buscando";navigator.geolocation.getCurrentPosition(p=>{b.textContent=t;cb(p.coords.latitude,p.coords.longitude)},()=>end("Sin permiso"),{timeout:12000,maximumAge:120000})};
+const lugares=async q=>((await get("https://geocoding-api.open-meteo.com/v1/search?count=10&language=es&countryCode=ES&name="+encodeURIComponent(q))).results||[]).filter(r=>/^PPL/.test(r.feature_code)).map(r=>({n:r.name,p:String(r.admin2||r.admin1||"").replace(/^Provincia de(l)? /,""),a:r.latitude,b:r.longitude,h:r.population||0})).sort((x,y)=>(nrm(y.n)===nrm(q))-(nrm(x.n)===nrm(q))||y.h-x.h).slice(0,6);
+// Buscador de localidades con lista de resultados
+const busca=(inp,out,cb)=>{let k,n=0;inp.oninput=()=>{clearTimeout(k);const q=inp.value.trim(),me=++n;if(q.length<3){out.innerHTML="";return}k=setTimeout(async()=>{try{const L=await lugares(q);if(me!==n)return;out.innerHTML=L.length?`<ul class="list">${L.map((x,i)=>`<li><button data-i="${i}"><b>${e(x.n)}</b><span class="s">${e(x.p)}</span></button></li>`).join("")}</ul>`:"<p>No encuentro esa localidad. Prueba con otro nombre.</p>";for(const b of out.querySelectorAll("button"))b.onclick=()=>{out.innerHTML="";inp.value="";cb(L[+b.dataset.i])}}catch{if(me===n)out.innerHTML="<p>Ahora no puedo buscar localidades. Prueba dentro de un momento.</p>"}},350)}};
+// [lat, lon, nombre, empresa, kW, enchufes, cantidades, plazas, pago, horario, direccion, clientes]
+const EN=["CCS","CHAdeMO","Tipo 2","Tesla","doméstico"];let C=[],O=null,sel=null,hi=null,mas=12;const M=mapa([40,-4],6),cv=L.canvas({padding:.3}),G=L.layerGroup().addTo(M);
+const ok=x=>{const n=+$("en").value,p=+$("po").value;return(n<0||x[5]>>n&1)&&(!p||x[4]>=p)&&(!$("gr").checked||x[8]===1)};
+const ench=x=>EN.map((n,i)=>x[5]>>i&1?(x[6]&&x[6][i]?x[6][i]+" ":"")+n:"").filter(Boolean).join(", ")||"Enchufe sin dato";
+const hor=h=>{if(!h)return"";if(/^24\/7$/.test(h))return"Abierto 24 horas";return"Horario: "+h.replace(/\bMo\b/g,"lun").replace(/\bTu\b/g,"mar").replace(/\bWe\b/g,"mié").replace(/\bTh\b/g,"jue").replace(/\bFr\b/g,"vie").replace(/\bSa\b/g,"sáb").replace(/\bSu\b/g,"dom").replace(/\bPH\b/g,"festivos").replace(/\boff\b/g,"cerrado")};
+const pot=x=>x[4]?`${num(x[4],x[4]%1?1:0)} kW<small>${x[4]>=50?"rápido":x[4]>=22?"medio":"lento"}</small>`:"<small>Potencia<br>sin dato</small>";
+function pinta(){G.clearLayers();C.forEach((x,i)=>{if(ok(x))L.circleMarker([x[0],x[1]],{renderer:cv,radius:x[4]>=50?7:6,weight:1,color:"#fff",fillColor:x[4]>=50?"#b91c1c":x[4]?"#4338ca":"#6b7280",fillOpacity:.92}).on("click",()=>uno(i,false)).addTo(G)});$("age").textContent=`${C.filter(ok).length.toLocaleString("es-ES")} cargadores en el mapa`}
+function lista(){sel=null;if(hi){hi.remove();hi=null}if(!O){$("p").innerHTML="<p>Busca tu localidad, usa “Cerca de mí” o toca un punto del mapa.</p>";return}
+ const L1=C.map((x,i)=>[i,dist(O.a,O.b,x[0],x[1])]).filter(y=>ok(C[y[0]])).sort((x,y)=>x[1]-y[1]).slice(0,mas);
+ $("p").innerHTML=`<h2>${e(O.n)}</h2>`+(L1.length?`<ul class="list">${L1.map(([i,d])=>`<li><button data-c="${i}"><span><b>${e(C[i][2]||"Cargador")}</b><br><span class="s">a ${km(d)}. ${ench(C[i])}</span></span><span class="kw">${pot(C[i])}</span></button></li>`).join("")}</ul>${L1.length===mas&&mas<60?'<button id="ms">Ver más</button>':""}`:"<p>No hay cargadores con esos filtros. Prueba a quitar alguno.</p>");
+ for(const b of $("p").querySelectorAll("[data-c]"))b.onclick=()=>uno(+b.dataset.c);if($("ms"))$("ms").onclick=()=>{mas+=12;lista()}}
+function uno(i,mv=true){sel=i;const x=C[i];if(hi)hi.remove();hi=L.circleMarker([x[0],x[1]],{radius:12,color:"#17163a",weight:3,fillColor:"#fde047",fillOpacity:1}).addTo(M);if(mv)M.setView([x[0],x[1]],16);
+ $("p").innerHTML=`${O?'<button id="bk">Volver a la lista</button>':""}<h2 style="margin-top:12px">${e(x[2]||"Cargador")}</h2>${x[3]?`<p>${e(x[3])}</p>`:""}<table><tr><th>Potencia máxima<td>${x[4]?num(x[4],x[4]%1?1:0)+" kW":"Sin dato"}<tr><th>Enchufes<td>${ench(x)}${x[7]?`<tr><th>Plazas<td>${x[7]}`:""}<tr><th>Precio<td>${["Sin dato","Consta como gratuito","De pago"][x[8]]}${x[9]?`<tr><th>Horario<td>${e(hor(x[9]).replace("Horario: ",""))}`:""}${x[10]?`<tr><th>Dirección<td>${e(x[10])}`:""}${x[11]?"<tr><th>Acceso<td>Solo clientes del lugar":""}</table><p style="margin-top:14px"><a class="ir" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${x[0]},${x[1]}">Cómo llegar</a></p><p class="s">Comprueba antes si está libre y funciona.</p>`;
+ if($("bk"))$("bk").onclick=()=>{M.setView([O.a,O.b],13);lista()};$("p").parentElement.scrollTop=0}
+const ir=x=>{O=x;mas=12;setHash(`${x.a.toFixed(3)},${x.b.toFixed(3)},${encodeURIComponent(x.n)}`);M.setView([x.a,x.b],13);lista()};
+busca($("q"),$("r"),x=>ir({...x,n:"Cerca de "+x.n}));$("gps").onclick=()=>gps($("gps"),(a,b)=>ir({n:"Los más cercanos a ti",a:+a.toFixed(3),b:+b.toFixed(3)}));
+for(const k of["en","po","gr"])$(k).onchange=()=>{mas=12;pinta();lista()};
+get("cargadores.json",60000).then(d=>{C=d.c;pinta();const[a,b,n]=location.hash.slice(1).split(",");if(+a&&+b){let t="Cerca de este punto";try{t=decodeURIComponent(n||t)}catch{}ir({a:+a,b:+b,n:t})}else lista()}).catch(()=>{$("age").textContent="No se han podido cargar los cargadores";$("p").innerHTML="<p>Comprueba la conexión y vuelve a abrir la página.</p>"});
+</script></body></html>
