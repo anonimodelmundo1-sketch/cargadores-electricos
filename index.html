@@ -2,7 +2,7 @@
 <title>Cargadores de coche eléctrico cerca de ti</title><meta name="description" content="Encuentra cargadores de coche eléctrico en España por enchufe y potencia. Gratis y sin registro.">
 <meta property="og:title" content="Cargadores de coche eléctrico cerca de ti"><meta property="og:description" content="Busca por localidad, enchufe y potencia en toda España.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23312e81'/%3E%3Cpath d='M18 4 8 18h7l-2 10 11-15h-7z' fill='%23fde047'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;600;800&display=swap"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="/comun/letras.css"><link rel="stylesheet" href="/comun/leaflet.css">
 <style>:root{color-scheme:light dark;--f:"Albert Sans";--bg:light-dark(#fff,#11111f);--ink:light-dark(#17163a,#efeffc);--dim:light-dark(#55557a,#b9b9d6);--line:light-dark(#d9d9ea,#34345a);--top:#312e81;--main:#4338ca;--a:light-dark(#4338ca,#b4b1ff)}
 *{box-sizing:border-box;min-width:0}[hidden]{display:none!important}html,body{height:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 var(--f),system-ui,sans-serif;display:grid;grid-template:auto minmax(0,1fr)/430px minmax(0,1fr)}
@@ -30,8 +30,8 @@ table{border-collapse:collapse;width:100%;font-size:16px}th,td{text-align:left;p
 <div id="p" aria-live="polite"></div>
 <h3>Colores del mapa</h3><div class="lg"><span><i style="background:#b91c1c"></i>50 kW o más</span><span><i style="background:#4338ca"></i>Menos de 50 kW</span><span><i style="background:#6b7280"></i>Potencia sin dato</span></div>
 <details><summary>Antes de ir</summary><p>Esta página no sabe si un cargador está libre, ocupado o averiado. Compruébalo en la aplicación de la empresa o en www.mapareve.es, el mapa oficial.</p><p>El mapa lo hacen voluntarios, así que pueden faltar cargadores o datos.</p></details>
-<p class="s">Datos: <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, licencia ODbL. Localidades: <a href="https://open-meteo.com/">Open-Meteo</a>. Rutas: <a href="https://project-osrm.org/">OSRM</a>, servidor de FOSSGIS. Esta página no es oficial. No guarda tu ubicación; solo la envía al servicio de rutas si pides una ruta desde donde estás.</p></aside><div id="map" aria-label="Mapa de cargadores"></div>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script><script>
+<p class="s">Datos: <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, licencia ODbL. Localidades: <a href="https://open-meteo.com/">Open-Meteo</a>. Rutas: <a href="https://project-osrm.org/">OSRM</a>, servidor de FOSSGIS. Esta página no es oficial. No guarda tu ubicación; solo la envía al servicio de rutas si pides una ruta desde donde estás. <a href="/privacidad.html" target="_top">Privacidad y condiciones</a>.</p></aside><div id="map" aria-label="Mapa de cargadores"></div>
+<script src="/comun/leaflet.js"></script><script>
 const $=i=>document.getElementById(i),e=s=>String(s??"").replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";"),nrm=s=>String(s??"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
 const get=(u,ms=25000,t="json")=>{const c=new AbortController(),k=setTimeout(()=>c.abort(),ms);return fetch(u,{signal:c.signal}).then(r=>{if(!r.ok)throw r.status;return r[t]()}).finally(()=>clearTimeout(k))};
 const dist=(a,b,c,d)=>Math.hypot((a-c)*111.32,(b-d)*111.32*Math.cos((a+c)/2*Math.PI/180)),km=v=>v<1?Math.round(v*100)*10+" m":v.toFixed(v<10?1:0).replace(".",",")+" km";
