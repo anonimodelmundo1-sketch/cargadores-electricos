@@ -1,0 +1,1964 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-21T19:34:35Z",
+    "timestamp_areas_base": "2026-12-21T12:01:06Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 673985681,
+  "lat": 28.4592093,
+  "lon": -16.2568532,
+  "tags": {
+    "addr:city": "Santa Cruz de Tenerife",
+    "addr:housenumber": "26",
+    "addr:postcode": "38005",
+    "addr:street": "Avenida Tres de Mayo",
+    "amenity": "charging_station",
+    "capacity": "6",
+    "fee": "yes",
+    "operator": "Disa"
+  }
+},
+{
+  "type": "node",
+  "id": 1351257284,
+  "lat": 40.4897459,
+  "lon": -4.0441481,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "16",
+    "capacity": "2",
+    "frequency": "50",
+    "model": "manual",
+    "name": "Babel Informática SL",
+    "voltage": "220"
+  }
+},
+{
+  "type": "node",
+  "id": 1409420054,
+  "lat": 41.6487593,
+  "lon": -4.7360223,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola"
+  }
+},
+{
+  "type": "node",
+  "id": 1409420234,
+  "lat": 41.6487415,
+  "lon": -4.7359652,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola"
+  }
+},
+{
+  "type": "node",
+  "id": 1502333086,
+  "lat": 40.4553197,
+  "lon": -3.8739787,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "yes",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "Temper"
+  }
+},
+{
+  "type": "node",
+  "id": 1599119763,
+  "lat": 40.5233730,
+  "lon": -3.8845311,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 1706376432,
+  "lat": 41.5197827,
+  "lon": 2.4212217,
+  "tags": {
+    "amenity": "charging_station",
+    "voltage": "220"
+  }
+},
+{
+  "type": "node",
+  "id": 1780667024,
+  "lat": 41.4200801,
+  "lon": 2.1815243,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 1781622312,
+  "lat": 36.8416614,
+  "lon": -2.4443424,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 1896959285,
+  "lat": 39.6857124,
+  "lon": 2.8380404,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "capacity:charging": "2",
+    "capacity:motorcar": "6",
+    "date": "2012",
+    "operator": "Feníe Energía",
+    "operator:wikidata": "Q113464312",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 2206403563,
+  "lat": 39.5144894,
+  "lon": -0.4401978,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 2219908800,
+  "lat": 42.5220883,
+  "lon": -4.7356436,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 2754695899,
+  "lat": 43.5412378,
+  "lon": -5.6655742,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "EDP Alvarez Garaya, Gijon",
+    "opening_hours": "24/7",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "payment:app": "yes",
+    "payment:rfid_card": "yes",
+    "socket:chademo": "1",
+    "socket:chademo:output": "50 kW",
+    "socket:schuko": "1",
+    "socket:type2": "1",
+    "socket:type2:output": "43 kW",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:output": "50 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 2813307171,
+  "lat": 40.9675803,
+  "lon": -5.6782578,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola"
+  }
+},
+{
+  "type": "node",
+  "id": 2813307172,
+  "lat": 40.9676256,
+  "lon": -5.6783161,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "operator:wikipedia": "es:Iberdrola"
+  }
+},
+{
+  "type": "node",
+  "id": 2814259717,
+  "lat": 41.3942074,
+  "lon": 2.1237921,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:none": "no",
+    "motorcar": "no",
+    "operator": "Endolla Barcelona",
+    "operator:wikidata": "Q129811747",
+    "scooter": "yes",
+    "socket:schuko": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 2814259718,
+  "lat": 41.3973443,
+  "lon": 2.1199367,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:none": "no",
+    "motorcar": "no",
+    "scooter": "yes",
+    "socket:schuko": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 2838138019,
+  "lat": 43.3394324,
+  "lon": -8.4085473,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971562,
+  "lat": 41.6090342,
+  "lon": -0.8873898,
+  "tags": {
+    "amenity": "charging_station",
+    "note": "Aparcamiento subterráneo P1 rojo A-06. 6 enchufes Schuko. L-S:10h a 22h.",
+    "socket:schuko": "6"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971563,
+  "lat": 41.6231593,
+  "lon": -0.9392357,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971564,
+  "lat": 41.6439808,
+  "lon": -0.9024153,
+  "tags": {
+    "amenity": "charging_station",
+    "layer": "-2",
+    "opening_hours": "24/7",
+    "socket:schuko": "8"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971565,
+  "lat": 41.6451103,
+  "lon": -0.8851650,
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:street": "Paseo de Sagasta",
+    "amenity": "charging_station",
+    "note": "Aparcamiento subterráneo El Corte Inglés. 2 enchufes Schuko. L-S: 10h a 22h.",
+    "opening_hours": "Mo-Sa 10:00-22:00",
+    "socket:schuko": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971567,
+  "lat": 41.6524719,
+  "lon": -0.8838023,
+  "tags": {
+    "addr:street": "Plaza Salamero",
+    "amenity": "charging_station",
+    "layer": "-1",
+    "note": "Carga vehículo eléctrico aparcamiento subterráneo Salamero. 11 enchufes Schuko. 24h.",
+    "socket:schuko": "11"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971568,
+  "lat": 41.6559205,
+  "lon": -0.8779476,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "layer": "-1",
+    "note": "Aparcamiento subterráneo Ayuntamiento. 24h.",
+    "opening_hours": "24/7",
+    "socket:schuko": "11"
+  }
+},
+{
+  "type": "node",
+  "id": 2868971569,
+  "lat": 41.6596581,
+  "lon": -0.9209766,
+  "tags": {
+    "addr:housenumber": "180",
+    "addr:street": "Avenida de Navarra",
+    "amenity": "charging_station",
+    "note": "Aparcamiento nivel 0 azul junto a P-40. 2 enchufes Schuko. L-S:10h a 22h,",
+    "opening_hours": "Mo-Sa 10:00-22:00",
+    "socket:schuko": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 2906221883,
+  "lat": 41.4058243,
+  "lon": 2.2014665,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Cepsa",
+    "brand:-2024": "Cepsa",
+    "brand:wikidata": "Q608819",
+    "capacity": "1",
+    "check_date": "2025-09-29",
+    "fee": "yes",
+    "operator": "Cepsa",
+    "operator:-2024": "Cepsa",
+    "operator:wikidata": "Q608819",
+    "operator:wikidata:-2024": "Q608819",
+    "socket:type2_combo": "1",
+    "socket:type2_combo:output": "150 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 3037155658,
+  "lat": 41.8492437,
+  "lon": 2.2278946,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "operator": "Estabanell"
+  }
+},
+{
+  "type": "node",
+  "id": 3051183880,
+  "lat": 41.6847989,
+  "lon": -0.8854218,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "operator": "CIRCE"
+  }
+},
+{
+  "type": "node",
+  "id": 3078244590,
+  "lat": 42.3387528,
+  "lon": -3.6973149,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "32",
+    "capacity": "1",
+    "fee": "yes",
+    "level": "-1",
+    "operator": "Parkmusa",
+    "socket:type3": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 3078244591,
+  "lat": 42.3387709,
+  "lon": -3.6972203,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "16",
+    "capacity": "1",
+    "fee": "yes",
+    "level": "-1",
+    "operator": "Parkmusa",
+    "socket:type3": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 3119127512,
+  "lat": 39.4706528,
+  "lon": -0.4871785,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3124210225,
+  "lat": 41.3935439,
+  "lon": 2.2042982,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3187664921,
+  "lat": 37.3821478,
+  "lon": -5.9875921,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "name": "Punto de carga para vehículos eléctricos",
+    "parking": "surface"
+  }
+},
+{
+  "type": "node",
+  "id": 3255591988,
+  "lat": 40.4192082,
+  "lon": -3.6888851,
+  "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "2",
+    "addr:postcode": "28014",
+    "addr:street": "Calle de Alfonso XII",
+    "amenity": "charging_station",
+    "brand": "TotalEnergies",
+    "brand:wikidata": "Q154037",
+    "capacity": "1",
+    "name": "Calle de Alfonso XII 2",
+    "operator": "TotalEnergies",
+    "operator:wikidata": "Q154037",
+    "socket:chademo": "1",
+    "socket:type2": "1",
+    "socket:type2_combo": "1",
+    "website": "evcharging-redirect.totalenergies.com/TwiZe2Gw"
+  }
+},
+{
+  "type": "node",
+  "id": 3257914969,
+  "lat": 42.3413480,
+  "lon": -3.7001251,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "32",
+    "bicycle": "no",
+    "capacity": "1",
+    "fee": "yes",
+    "level": "-1",
+    "location": "Parking Plaza Mayor",
+    "socket:type3": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 3257914970,
+  "lat": 42.3413469,
+  "lon": -3.7001016,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "16",
+    "bicycle": "no",
+    "capacity": "1",
+    "fee": "yes",
+    "level": "-1",
+    "location": "Parking Plaza Mayor",
+    "socket:type3": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 3391891615,
+  "lat": 41.3929053,
+  "lon": 2.1464911,
+  "tags": {
+    "amenity": "charging_station",
+    "note": "Connection Type: CEE 7/4 - Schuko - Type F",
+    "operator": "LIVE - Endesa",
+    "socket:schuko": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 3412026390,
+  "lat": 43.5254390,
+  "lon": -5.6557196,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "Gasolinera de Ceares"
+  }
+},
+{
+  "type": "node",
+  "id": 3469979371,
+  "lat": 43.3009573,
+  "lon": -2.0022710,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747"
+  }
+},
+{
+  "type": "node",
+  "id": 3716938034,
+  "lat": 40.4584994,
+  "lon": -3.6166489,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "brand": "Ionity",
+    "brand:wikidata": "Q42717773",
+    "capacity": "6",
+    "fee": "yes",
+    "name": "Ionity Campo de las Naciones",
+    "network": "Ionity",
+    "opening_hours": "24/7",
+    "operator": "Ionity",
+    "operator:wikidata": "Q42717773",
+    "payment:app": "yes",
+    "payment:contactless": "yes",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "350 kW",
+    "website": "https://ionity.eu"
+  }
+},
+{
+  "type": "node",
+  "id": 3766994593,
+  "lat": 41.4706791,
+  "lon": 2.0850843,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3852989773,
+  "lat": 27.8082124,
+  "lon": -17.9158210,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "operator": "Endesa",
+    "operator:wikidata": "Q1275336",
+    "socket:schuko": "1",
+    "socket:type2": "1",
+    "voltage": "240"
+  }
+},
+{
+  "type": "node",
+  "id": 3852995927,
+  "lat": 27.7773663,
+  "lon": -17.9077820,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "Llanos Blancos",
+    "operator": "Endesa",
+    "operator:wikidata": "Q1275336",
+    "operator:wikipedia": "es:Endesa",
+    "socket:schuko": "1",
+    "socket:type2": "1",
+    "voltage": "240"
+  }
+},
+{
+  "type": "node",
+  "id": 3857010497,
+  "lat": 39.6110128,
+  "lon": 2.6991118,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3857010498,
+  "lat": 39.6017102,
+  "lon": 2.6877387,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3867065027,
+  "lat": 41.1342323,
+  "lon": 1.1682852,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Tarragona",
+    "addr:postcode": "43110",
+    "addr:street": "exit 12 Autovia T-11",
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "2",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "Tarragona Supercharger",
+    "network": "Tesla Supercharger Stations",
+    "not:brand:wikidata": "Q478214",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "operator:wikipedia": "en:Tesla, Inc.",
+    "parking:fee": "no",
+    "ref:tesla": "tarragonasupercharger",
+    "short_name": "Tesla",
+    "socket:tesla_supercharger": "2",
+    "socket:tesla_supercharger:output": "150 kW",
+    "socket:type2_combo": "2",
+    "socket:type2_combo:output": "150 kW",
+    "truck": "no",
+    "website": "https://www.tesla.com/findus/location/supercharger/tarragonasupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 3902797275,
+  "lat": 39.5916454,
+  "lon": 2.6436621,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3902797276,
+  "lat": 39.5905251,
+  "lon": 2.6443192,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 3931669271,
+  "lat": 43.3918528,
+  "lon": -5.6541754,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "name": "Estación de carga de vehículos eléctricos",
+    "operator": "edp",
+    "operator:wikidata": "Q1341222"
+  }
+},
+{
+  "type": "node",
+  "id": 4144995543,
+  "lat": 43.2590995,
+  "lon": -2.9143585,
+  "tags": {
+    "addr:street": "Begoñako Andra Mari kalea",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "authentication:nfc": "no",
+    "authentication:none": "no",
+    "authentication:phone_call": "no",
+    "authentication:short_message": "no",
+    "bicycle": "no",
+    "fee": "yes",
+    "motorcar": "no",
+    "name": "Ibil Begoña",
+    "operator": "Ibil",
+    "operator:wikidata": "Q131896188",
+    "scooter": "no",
+    "socket:chademo": "1",
+    "socket:type2_combo": "1",
+    "truck": "no",
+    "voltage": "400"
+  }
+},
+{
+  "type": "node",
+  "id": 4159123217,
+  "lat": 40.6409106,
+  "lon": -3.7319296,
+  "tags": {
+    "amenity": "charging_station",
+    "name": "Electric car charge"
+  }
+},
+{
+  "type": "node",
+  "id": 4159123218,
+  "lat": 40.4074003,
+  "lon": -3.7201692,
+  "tags": {
+    "addr:city": "Madrid",
+    "addr:postcode": "28005",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "capacity": "2",
+    "covered": "no",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "Calle Calle de los Chulapos 2 Madrid - 01",
+    "nohousenumber": "yes",
+    "opening_hours": "24/7",
+    "operator": "Iberdrola",
+    "operator:wikidata": "Q1437502",
+    "parking:fee": "no",
+    "socket:chademo": "1",
+    "socket:type2": "1",
+    "socket:type2_combo": "1",
+    "website": "https://mobilityqr.iberdrola.com/ttcliews/LqA6jjLdx5ce"
+  }
+},
+{
+  "type": "node",
+  "id": 4204266205,
+  "lat": 29.1321264,
+  "lon": -13.4625585,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "opening_hours": "24/7",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4226261899,
+  "lat": 42.8275939,
+  "lon": -2.7758201,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "ADS vitoria"
+  }
+},
+{
+  "type": "node",
+  "id": 4249909797,
+  "lat": 42.6730586,
+  "lon": -8.7247453,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4250103789,
+  "lat": 41.0791068,
+  "lon": 1.1324781,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "operator": "Мой дом"
+  }
+},
+{
+  "type": "node",
+  "id": 4270320638,
+  "lat": 39.4806776,
+  "lon": -6.3674421,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:app": "yes",
+    "capacity": "3",
+    "covered": "no",
+    "description": "Centro de Recarga de vehículos eléctricos",
+    "fee": "no",
+    "fuel:electricity": "yes",
+    "motorcar": "yes",
+    "motorcycle": "yes",
+    "name": "Edificio Valhondo",
+    "opening_hours": "24/7",
+    "operator": "Urbansol",
+    "parking:fee": "no",
+    "socket:type2": "3",
+    "socket:type2:output": "5 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 4305181390,
+  "lat": 43.3808050,
+  "lon": -8.3351317,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4305666915,
+  "lat": 42.3123327,
+  "lon": -3.7041789,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Burgos",
+    "addr:postcode": "09100",
+    "addr:street": "Km 235 Autovía A1",
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "6",
+    "covered": "yes",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "Burgos Supercharger",
+    "not:brand:wikidata": "Q478214",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "operator:wikipedia": "en:Tesla, Inc.",
+    "parking:fee": "no",
+    "ref:tesla": "burgossupercharger",
+    "short_name": "Tesla",
+    "socket:tesla_supercharger": "6",
+    "socket:tesla_supercharger:output": "150 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "150 kW",
+    "truck": "no",
+    "website": "https://www.tesla.com/findus/location/supercharger/burgossupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 4305668808,
+  "lat": 40.7530017,
+  "lon": 0.6064330,
+  "tags": {
+    "access": "yes",
+    "addr:city": "L'Aldea",
+    "addr:milestone": "11.5",
+    "addr:postcode": "43896",
+    "addr:street": "N-340",
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "16",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "L'Aldea Supercharger",
+    "nohousenumber": "yes",
+    "not:brand:wikidata": "Q478214",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "operator:wikipedia": "en:Tesla, Inc.",
+    "parking:fee": "no",
+    "ref:tesla": "laldeasupercharger",
+    "short_name": "Tesla",
+    "socket:tesla_supercharger": "8",
+    "socket:tesla_supercharger:output": "150 kW",
+    "socket:type2_combo": "8;8",
+    "socket:type2_combo:output": "150 kW;250 kW",
+    "truck": "no",
+    "website": "https://www.tesla.com/findus/location/supercharger/laldeasupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 4323503055,
+  "lat": 41.6603920,
+  "lon": -0.9250966,
+  "tags": {
+    "amenity": "charging_station",
+    "note": "Chademo. J1772. Mennekes.",
+    "socket:chademo": "1",
+    "socket:type1_combo": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4369342801,
+  "lat": 37.5540668,
+  "lon": -2.6138499,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Cúllar",
+    "addr:postcode": "18850",
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "8",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "Cúllar Supercharger",
+    "not:brand:wikidata": "Q478214",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "parking:fee": "yes",
+    "ref:tesla": "cullarspainsupercharger",
+    "short_name": "Tesla",
+    "socket:tesla_supercharger": "8",
+    "socket:tesla_supercharger:output": "150 kW",
+    "socket:type2_combo": "8",
+    "socket:type2_combo:output": "150 kW",
+    "truck": "no",
+    "website": "https://www.tesla.com/findus/location/supercharger/cullarspainsupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 4411979634,
+  "lat": 43.3900944,
+  "lon": -3.7041046,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "Urbener",
+    "socket:type2": "2",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4411993334,
+  "lat": 43.4117911,
+  "lon": -3.8421736,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "4",
+    "fee": "yes",
+    "opening_hours": "24/7",
+    "operator": "Urbener",
+    "socket:type2": "4",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4411996032,
+  "lat": 43.4226843,
+  "lon": -3.8434881,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Ibil",
+    "operator:wikidata": "Q131896188"
+  }
+},
+{
+  "type": "node",
+  "id": 4412001408,
+  "lat": 43.4459840,
+  "lon": -3.8544278,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Carrefour",
+    "socket:type2": "1",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4412003775,
+  "lat": 43.4537434,
+  "lon": -3.8715073,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747",
+    "operator:wikipedia": "es:Repsol",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4412005090,
+  "lat": 43.4512347,
+  "lon": -3.8332114,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Viesgo",
+    "operator:wikidata": "Q5829004",
+    "operator:wikipedia": "es:Viesgo",
+    "socket:schuko": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4412006780,
+  "lat": 43.4592556,
+  "lon": -3.8087169,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "bus": "no",
+    "capacity": "1",
+    "fee": "yes",
+    "hgv": "no",
+    "motorcar": "yes",
+    "operator": "Viesgo",
+    "operator:wikidata": "Q5829004",
+    "scooter": "no",
+    "socket:schuko": "1",
+    "socket:type2": "1",
+    "voltage": "7"
+  }
+},
+{
+  "type": "node",
+  "id": 4412009042,
+  "lat": 43.4783396,
+  "lon": -3.7891406,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "bus": "no",
+    "capacity": "1",
+    "fee": "yes",
+    "hgv": "no",
+    "motorcar": "yes",
+    "operator": "Repsol",
+    "operator:wikidata": "Q174747",
+    "scooter": "no",
+    "socket:type2": "1",
+    "socket:type2:output": "11kw"
+  }
+},
+{
+  "type": "node",
+  "id": 4412010021,
+  "lat": 43.4714924,
+  "lon": -3.7991355,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Viesgo",
+    "operator:wikidata": "Q5829004",
+    "socket:schuko": "1",
+    "socket:type2": "1",
+    "voltage": "7"
+  }
+},
+{
+  "type": "node",
+  "id": 4412011762,
+  "lat": 43.3488372,
+  "lon": -4.0504992,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Viesgo",
+    "operator:wikidata": "Q5829004",
+    "socket:schuko": "1",
+    "voltage": "2,3"
+  }
+},
+{
+  "type": "node",
+  "id": 4412013689,
+  "lat": 43.3504137,
+  "lon": -4.0493622,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Viesgo",
+    "operator:wikidata": "Q5829004",
+    "socket:schuko": "1",
+    "socket:type2": "1",
+    "voltage": "3,70"
+  }
+},
+{
+  "type": "node",
+  "id": 4412013690,
+  "lat": 43.3282562,
+  "lon": -4.1907262,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "Urbener",
+    "socket:type2": "2",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4412017434,
+  "lat": 43.2694515,
+  "lon": -4.2497098,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "Urbener",
+    "socket:type2": "2",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4412019515,
+  "lat": 43.3558637,
+  "lon": -4.0940845,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "Urbener",
+    "socket:type2": "2",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4412022987,
+  "lat": 43.3904301,
+  "lon": -4.1082150,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "Paradores",
+    "socket:cee_red_32a": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4412023413,
+  "lat": 43.0074018,
+  "lon": -4.1284854,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "Urbener",
+    "socket:type2": "2",
+    "voltage": "22"
+  }
+},
+{
+  "type": "node",
+  "id": 4412026211,
+  "lat": 43.4112087,
+  "lon": -3.5425217,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "IBIL",
+    "socket:chademo": "1",
+    "socket:type2": "1",
+    "socket:type2_combo": "1",
+    "voltage": "43"
+  }
+},
+{
+  "type": "node",
+  "id": 4412032408,
+  "lat": 43.3571942,
+  "lon": -3.4230793,
+  "tags": {
+    "amenity": "charging_station",
+    "brand": "Tesla",
+    "brand:wikidata": "Q478214",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Tesla Destination Charger",
+    "operator": "Paradores",
+    "socket:cee_red_32a": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4415252970,
+  "lat": 43.4632849,
+  "lon": -3.7236509,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "10",
+    "fee": "yes",
+    "operator": "Camping Derbi de Loredo"
+  }
+},
+{
+  "type": "node",
+  "id": 4429212790,
+  "lat": 40.4351966,
+  "lon": -3.7092182,
+  "tags": {
+    "addr:city": "Madrid",
+    "addr:housenumber": "42",
+    "addr:postcode": "28015",
+    "addr:street": "Calle de Fernández de los Ríos",
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "name": "Teatro de la Abadía, Chamberí. Madrid",
+    "operator": "Wenea",
+    "operator:wikidata": "Q127503074",
+    "socket:chademo": "1",
+    "socket:type2": "1",
+    "socket:type2_combo": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4431274209,
+  "lat": 43.5220930,
+  "lon": -5.6838854,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "no",
+    "operator": "IBIL",
+    "socket:chademo": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4431283173,
+  "lat": 43.5168441,
+  "lon": -5.6889493,
+  "tags": {
+    "access": "private",
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "socket:chademo": "1",
+    "socket:type2": "1",
+    "socket:type2_combo": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4431299013,
+  "lat": 43.5384983,
+  "lon": -5.6508719,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222",
+    "operator:wikipedia": "pt:Energias de Portugal"
+  }
+},
+{
+  "type": "node",
+  "id": 4431358089,
+  "lat": 42.5924117,
+  "lon": -4.3303949,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "1",
+    "fee": "no",
+    "note": "Contact with the municipal police / Contactar con la policía local",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4434836444,
+  "lat": 42.0259738,
+  "lon": -4.5489391,
+  "tags": {
+    "access": "yes",
+    "amenity": "charging_station",
+    "amperage": "50",
+    "brand": "IBIL",
+    "capacity": "1",
+    "fee": "yes",
+    "operator": "IBIL",
+    "socket:chademo": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4437569128,
+  "lat": 40.6160452,
+  "lon": -3.5852253,
+  "tags": {
+    "access": "customers",
+    "amenity": "charging_station",
+    "authentication:none": "yes",
+    "brand": "Ionity",
+    "brand:wikidata": "Q42717773",
+    "capacity": "6",
+    "fee": "no",
+    "motorcar": "no",
+    "name": "Ionity Jarama",
+    "note": "Also available cabinets three-phase IEC 3x32 A 22 kW and 6 Schukos 16 A 3.7 kW",
+    "opening_hours": "08:00-23:00",
+    "operator": "Ionity",
+    "scooter": "no",
+    "socket:cee_red_32a": "25",
+    "socket:type2": "7",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "350 kW"
+  }
+},
+{
+  "type": "node",
+  "id": 4437799311,
+  "lat": 38.0382105,
+  "lon": -1.1493338,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Murcia",
+    "addr:postcode": "30110",
+    "addr:street": "km 760 Autovía A-7",
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "20",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "Murcia Supercharger",
+    "not:brand:wikidata": "Q478214",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "parking:fee": "no",
+    "payment:app": "yes",
+    "ref:tesla": "muricasupercharger",
+    "short_name": "Tesla",
+    "socket:tesla_supercharger": "10",
+    "socket:tesla_supercharger:output": "150 kW",
+    "socket:type2_combo": "20",
+    "socket:type2_combo:output": "250 kW",
+    "truck": "no",
+    "website": "https://www.tesla.com/findus/location/supercharger/muricasupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 4437799312,
+  "lat": 38.0383869,
+  "lon": -1.1492419,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "32",
+    "capacity": "2",
+    "fee": "no",
+    "name": "Centro Comercial Nueva Condomina",
+    "note": "Solicitar tarjeta en atención al cliente previa entrega de datos.",
+    "opening_hours": "10:00-22:00",
+    "socket:type2": "2",
+    "voltage": "230"
+  }
+},
+{
+  "type": "node",
+  "id": 4447342960,
+  "lat": 43.5233494,
+  "lon": -5.6122359,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "EDP",
+    "operator:wikidata": "Q1341222"
+  }
+},
+{
+  "type": "node",
+  "id": 4458185286,
+  "lat": 39.5750459,
+  "lon": 2.6479885,
+  "tags": {
+    "amenity": "charging_station",
+    "bicycle": "no",
+    "bus": "no",
+    "description": "5 punts de càrrega 22 kW",
+    "hgv": "no",
+    "motorcar": "yes",
+    "name": "SMAP Via Roma",
+    "operator": "SMAP",
+    "scooter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4458185287,
+  "lat": 39.5758070,
+  "lon": 2.6489512,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "4",
+    "description": "2 punts de càrrega lents",
+    "name": "Aparcament Plaça dels Patins"
+  }
+},
+{
+  "type": "node",
+  "id": 4458839595,
+  "lat": 41.3631569,
+  "lon": 1.7646262,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "base Villafranca"
+  }
+},
+{
+  "type": "node",
+  "id": 4461029991,
+  "lat": 38.0424539,
+  "lon": -3.2783767,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "torreperojil"
+  }
+},
+{
+  "type": "node",
+  "id": 4463931989,
+  "lat": 36.9453024,
+  "lon": -2.1187407,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "biotec family"
+  }
+},
+{
+  "type": "node",
+  "id": 4465043194,
+  "lat": 41.6263879,
+  "lon": 2.2889895,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Alpla (botes basillos)"
+  }
+},
+{
+  "type": "node",
+  "id": 4465098590,
+  "lat": 41.6264119,
+  "lon": 2.2894944,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Eurocoat group"
+  }
+},
+{
+  "type": "node",
+  "id": 4466404089,
+  "lat": 37.3824294,
+  "lon": -5.9291209,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Bote basillos"
+  }
+},
+{
+  "type": "node",
+  "id": 4471308689,
+  "lat": 37.1724236,
+  "lon": -3.6749485,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Grana genil"
+  }
+},
+{
+  "type": "node",
+  "id": 4485896940,
+  "lat": 28.4484350,
+  "lon": -16.4570107,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4485896941,
+  "lat": 28.4484137,
+  "lon": -16.4570186,
+  "tags": {
+    "amenity": "charging_station"
+  }
+},
+{
+  "type": "node",
+  "id": 4489090889,
+  "lat": 36.7361604,
+  "lon": -4.6926993,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Pizarra naranja, limones"
+  }
+},
+{
+  "type": "node",
+  "id": 4492019891,
+  "lat": 41.5483427,
+  "lon": 2.2312637,
+  "tags": {
+    "amenity": "charging_station",
+    "motorcar": "yes",
+    "operator": "Moldstock"
+  }
+},
+{
+  "type": "node",
+  "id": 4492710851,
+  "lat": 41.3132067,
+  "lon": -2.0022304,
+  "tags": {
+    "access": "yes",
+    "addr:city": "Ariza",
+    "addr:housenumber": "197",
+    "addr:postcode": "50220",
+    "addr:street": "Carretera de Madrid",
+    "amenity": "charging_station",
+    "brand": "Tesla Supercharger",
+    "brand:wikidata": "Q17089620",
+    "capacity": "6",
+    "fee": "yes",
+    "motorcar": "yes",
+    "name": "Ariza Supercharger",
+    "not:brand:wikidata": "Q478214",
+    "opening_hours": "24/7",
+    "operator": "Tesla",
+    "operator:wikidata": "Q478214",
+    "parking:fee": "no",
+    "ref:tesla": "arizasupercharger",
+    "short_name": "Tesla",
+    "socket:tesla_supercharger": "6",
+    "socket:tesla_supercharger:output": "150 kW",
+    "socket:tesla_supercharger_ccs:output": "150 kW",
+    "socket:type2_combo": "6",
+    "socket:type2_combo:output": "150 kW",
+    "truck": "no",
+    "website": "https://www.tesla.com/findus/location/supercharger/arizasupercharger"
+  }
+},
+{
+  "type": "node",
+  "id": 4493841695,
+  "lat": 37.2986335,
+  "lon": -4.8805628,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "MJ Fernández Aranda"
+  }
+},
+{
+  "type": "node",
+  "id": 4501795189,
+  "lat": 36.7356752,
+  "lon": -3.5517626,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Petaca"
+  }
+},
+{
+  "type": "node",
+  "id": 4507397085,
+  "lat": 41.6117127,
+  "lon": -4.7331340,
+  "tags": {
+    "amenity": "charging_station",
+    "amperage": "32",
+    "capacity": "1",
+    "fee": "no",
+    "name": "Punto Recarga Vehículo Eléctrico",
+    "opening_hours": "24/7",
+    "socket:type2": "1",
+    "voltage": "230"
+  }
+},
+{
+  "type": "node",
+  "id": 4509106989,
+  "lat": 36.8426795,
+  "lon": -2.4219640,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Casi,Almería"
+  }
+},
+{
+  "type": "node",
+  "id": 4509127391,
+  "lat": 36.8522110,
+  "lon": -2.3706625,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Casi aeropuerto"
+  }
+},
+{
+  "type": "node",
+  "id": 4509517889,
+  "lat": 36.9042793,
+  "lon": -2.1783819,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Casi san Isidro"
+  }
+},
+{
+  "type": "node",
+  "id": 4512774492,
+  "lat": 41.3490098,
+  "lon": 2.0988434,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Walter dec"
+  }
+},
+{
+  "type": "node",
+  "id": 4512908015,
+  "lat": 42.8171459,
+  "lon": -1.6013767,
+  "tags": {
+    "amenity": "charging_station",
+    "motorcar": "yes",
+    "name": "Ingeteam",
+    "operator": "Ingeteam",
+    "socket:schuko": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4512908016,
+  "lat": 42.8171162,
+  "lon": -1.6013592,
+  "tags": {
+    "amenity": "charging_station",
+    "motorcar": "yes",
+    "name": "Ingeteam",
+    "operator": "Ingeteam",
+    "socket:schuko": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4513581790,
+  "lat": 41.6170855,
+  "lon": 2.1370281,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Serigrafia portal s.l"
+  }
+},
+{
+  "type": "node",
+  "id": 4514762090,
+  "lat": 37.0317612,
+  "lon": -4.5335733,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Perfumería De ruy"
+  }
+},
+{
+  "type": "node",
+  "id": 4519214491,
+  "lat": 36.9490977,
+  "lon": -4.0645983,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Los granainos"
+  }
+},
+{
+  "type": "node",
+  "id": 4519260591,
+  "lat": 36.9586116,
+  "lon": -4.1106885,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Hortoventas"
+  }
+},
+{
+  "type": "node",
+  "id": 4519283690,
+  "lat": 36.9663919,
+  "lon": -4.1392270,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Fresh María"
+  }
+},
+{
+  "type": "node",
+  "id": 4519309589,
+  "lat": 36.9593792,
+  "lon": -4.1313897,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Lecar (Frutas y verduras)"
+  }
+},
+{
+  "type": "node",
+  "id": 4520292590,
+  "lat": 41.3309234,
+  "lon": 2.1180092,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Diego Martínez grupo (F)"
+  }
+},
+{
+  "type": "node",
+  "id": 4520394593,
+  "lat": 41.3166519,
+  "lon": 2.1423757,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Seur Barcelona"
+  }
+},
+{
+  "type": "node",
+  "id": 4522504090,
+  "lat": 38.1419614,
+  "lon": -3.7154614,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Seur Bailen"
+  }
+},
+{
+  "type": "node",
+  "id": 4523110412,
+  "lat": 36.6104855,
+  "lon": -6.2092877,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Seur (Puerto de Santa Maria)"
+  }
+},
+{
+  "type": "node",
+  "id": 4533219091,
+  "lat": 39.4367761,
+  "lon": -0.3545233,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Mercavalència"
+  }
+},
+{
+  "type": "node",
+  "id": 4542507289,
+  "lat": 41.3354803,
+  "lon": 2.1139454,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Hortec"
+  }
+},
+{
+  "type": "node",
+  "id": 4547164091,
+  "lat": 41.9924554,
+  "lon": 2.8190425,
+  "tags": {
+    "amenity": "charging_station",
+    "description": "accept Chademo 50kW, CCS Combo 50kW, Mennekes type 2 43kW",
+    "fee": "no",
+    "maxstay": "30 minutes",
+    "operator": "Ajuntament de Girona",
+    "ref": "001"
+  }
+},
+{
+  "type": "node",
+  "id": 4547654689,
+  "lat": 41.0113447,
+  "lon": 0.9128897,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Hawo fruit"
+  }
+},
+{
+  "type": "node",
+  "id": 4549726275,
+  "lat": 43.0982454,
+  "lon": -3.2833514,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Ibil",
+    "operator:wikidata": "Q131896188",
+    "socket:type2": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 4549730923,
+  "lat": 40.4205639,
+  "lon": -3.5556877,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:none": "yes",
+    "fee": "no",
+    "maxstay": "31 minutes",
+    "opening_hours": "09:00-22:00",
+    "operator": "Lidl",
+    "operator:wikidata": "Q151954",
+    "socket:chademo": "2",
+    "socket:type2": "2",
+    "socket:type2_combo": "2"
+  }
+},
+{
+  "type": "node",
+  "id": 4550544890,
+  "lat": 39.4791762,
+  "lon": -0.5596728,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Ramoneda (RDA)"
+  }
+},
+{
+  "type": "node",
+  "id": 4551619497,
+  "lat": 37.9006470,
+  "lon": -4.7094659,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Tradiscor"
+  }
+},
+{
+  "type": "node",
+  "id": 4551731489,
+  "lat": 37.3674436,
+  "lon": -5.8822662,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Ramoneda (RMD)"
+  }
+},
+{
+  "type": "node",
+  "id": 4553637182,
+  "lat": 43.2103195,
+  "lon": -3.1251108,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "IBIL",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4553644514,
+  "lat": 43.1715669,
+  "lon": -2.6172037,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "IBIL",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4553652812,
+  "lat": 43.1830590,
+  "lon": -2.4798885,
+  "tags": {
+    "amenity": "charging_station",
+    "operator": "Ibil",
+    "operator:wikidata": "Q131896188",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4555304900,
+  "lat": 43.0285812,
+  "lon": -2.4091538,
+  "tags": {
+    "amenity": "charging_station",
+    "capacity": "2",
+    "fee": "no",
+    "operator": "IBIL",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4555304908,
+  "lat": 43.2896436,
+  "lon": -2.8590398,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "IBIL",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4555304909,
+  "lat": 43.2481560,
+  "lon": -2.9053053,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "IBIL",
+    "socket:schuko": "1",
+    "socket:type2": "1"
+  }
+},
+{
+  "type": "node",
+  "id": 4555304910,
+  "lat": 43.2855904,
+  "lon": -2.9953735,
+  "tags": {
+    "amenity": "charging_station",
+    "authentication:membership_card": "yes",
+    "capacity": "2",
+    "fee": "yes",
+    "operator": "IBIL",
+    "socket:schuko": "
